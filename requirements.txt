@@ -1,0 +1,13 @@
+numpy>=1.24
+scipy>=1.10
+skyfield>=1.46
+skyfield-data>=0.0.4
+jplephem>=2.20
+sgp4>=2.22
+astropy>=5.0
+astropy-iers-data
+pyproj>=3.5
+matplotlib>=3.7
+pyshp>=2.3
+Pillow>=9.0
+pytest>=7.0

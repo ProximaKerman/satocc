@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "If you use satocc in a publication, please cite this repository."
+title: "satocc: satellite occultation and transit bands across the Moon and the Sun"
+abstract: >-
+  satocc computes the ground tracks (bands) from which a satellite is seen
+  transiting the Moon or the Sun, plus local pass forecasts, sky panoramas,
+  terrain-horizon charts and 3D orbit displays. It combines public TLE or
+  CCSDS-OEM ephemerides with JPL ephemerides, IERS Earth orientation, SRTM
+  terrain and real lunar/solar imagery.
+authors:
+  - name: "satocc contributors"
+version: "0.9.6"
+date-released: "2026-11-26"
+license: MIT
+repository-code: "https://github.com/ProximaKerman/satocc"
+keywords:
+  - astronomy
+  - satellite
+  - occultation
+  - transit
+  - ISS
+  - skyfield
